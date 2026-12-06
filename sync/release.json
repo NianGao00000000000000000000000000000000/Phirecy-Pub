@@ -1,25 +1,25 @@
-﻿{
-    "schema":  "1.0",
-    "channel":  "stable",
-    "minSupported":  "0.3.0",
-    "latest":  {
-                   "version":  "0.3.3",
-                   "build":  303,
-                   "publishedAt":  "2026-12-06T19:27:01.8885612+08:00",
-                   "notes":  "数学专项练习（嵌套根式/开平方根）、科学计数法、同档出题率 80%；竖屏、数学键盘、同步菜单修复",
-                   "win":  {
-                               "url":  "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.3/Phirecy-Portable-0.3.3.exe",
-                               "bytes":  112272200,
-                               "sha256":  "179872eb9babc0c3b37926184ddc9d4c0849bdd9b9e5461ee04d7a6bbef0da2d"
-                           },
-                   "android":  {
-                                   "url":  "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.3/Phirecy-0.3.3.apk",
-                                   "bytes":  4895385,
-                                   "sha256":  "5503043f0c0ee9b0099772855d062571a2852f08c394da22a93ff5893ff1d0ea",
-                                   "versionCode":  303
-                               },
-                   "pwa":  {
-                               "build":  "phirecy-0.3.3"
-                           }
-               }
+{
+  "schema": "1.0",
+  "channel": "stable",
+  "minSupported": "0.3.0",
+  "latest": {
+    "version": "0.3.3",
+    "build": 303,
+    "publishedAt": "2026-12-06T19:27:01.8885612+08:00",
+    "notes": "数学专项练习（嵌套根式/开平方根）、科学计数法、同档出题率 80%；竖屏、数学键盘、同步菜单修复",
+    "win": {
+      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.3/Phirecy-Portable-0.3.3.exe",
+      "bytes": 112272200,
+      "sha256": "179872eb9babc0c3b37926184ddc9d4c0849bdd9b9e5461ee04d7a6bbef0da2d"
+    },
+    "android": {
+      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.3/Phirecy-0.3.3.apk",
+      "bytes": 4895385,
+      "sha256": "5503043f0c0ee9b0099772855d062571a2852f08c394da22a93ff5893ff1d0ea",
+      "versionCode": 303
+    },
+    "pwa": {
+      "build": "phirecy-0.3.3"
+    }
+  }
 }
