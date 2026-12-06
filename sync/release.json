@@ -14,8 +14,8 @@
     },
     "android": {
       "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.4/Phirecy-0.3.4.apk",
-      "bytes": 5882682,
-      "sha256": "7439e0274c837121ce79c07cfeb3a3b7017eaaae20a2a6526430c92882c0032f",
+      "bytes": 4897742,
+      "sha256": "2e4dc71c6109a29ca64f580bd01ae7c2de0e378c91454e34ebe8b901737237a9",
       "versionCode": 304
     },
     "pwa": {
