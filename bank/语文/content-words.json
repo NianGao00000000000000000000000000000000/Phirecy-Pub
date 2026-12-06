@@ -1,0 +1,2010 @@
+[
+  {
+    "id": "sc-1",
+    "type": "实词",
+    "tags": [
+      "张衡传"
+    ],
+    "kind": "word",
+    "prompt": "属",
+    "context": "衡少善属文",
+    "correct": "连缀、撰述（写文章）",
+    "wrong": [
+      "同“嘱”，叮嘱、委托",
+      "归属于、属于这一类"
+    ]
+  },
+  {
+    "id": "sc-2",
+    "type": "实词",
+    "tags": [
+      "陈情表"
+    ],
+    "kind": "word",
+    "prompt": "举",
+    "context": "后刺史臣荣举臣秀才",
+    "correct": "推举、推荐",
+    "wrong": [
+      "全都、尽",
+      "抬起、举动"
+    ]
+  },
+  {
+    "id": "sc-3",
+    "type": "实词",
+    "tags": [
+      "陈情表"
+    ],
+    "kind": "word",
+    "prompt": "除",
+    "context": "除臣洗马",
+    "correct": "授官、任命",
+    "wrong": [
+      "清除、除掉",
+      "辞旧迎新"
+    ]
+  },
+  {
+    "id": "sc-4",
+    "type": "实词",
+    "tags": [
+      "张衡传"
+    ],
+    "kind": "word",
+    "prompt": "迁",
+    "context": "再迁为太史令",
+    "correct": "调动官职（升迁）",
+    "wrong": [
+      "迁移、搬迁",
+      "贬谪、降职"
+    ]
+  },
+  {
+    "id": "sc-5",
+    "type": "实词",
+    "tags": [
+      "邹忌讽齐王纳谏"
+    ],
+    "kind": "word",
+    "prompt": "诚",
+    "context": "臣诚知不如徐公美",
+    "correct": "确实、实在",
+    "wrong": [
+      "真诚、诚挚",
+      "如果、果真"
+    ]
+  },
+  {
+    "id": "sc-6",
+    "type": "实词",
+    "tags": [
+      "出师表"
+    ],
+    "kind": "word",
+    "prompt": "信",
+    "context": "愿陛下亲之信之",
+    "correct": "信任、相信",
+    "wrong": [
+      "确实、信息",
+      "用为信使"
+    ]
+  },
+  {
+    "id": "sc-7",
+    "type": "实词",
+    "tags": [
+      "鸿门宴"
+    ],
+    "kind": "word",
+    "prompt": "谢",
+    "context": "旦日不可不蚤自来谢项王",
+    "correct": "道歉、谢罪",
+    "wrong": [
+      "感谢",
+      "凋谢、辞别"
+    ]
+  },
+  {
+    "id": "sc-8",
+    "type": "实词",
+    "tags": [
+      "山行"
+    ],
+    "kind": "word",
+    "prompt": "坐",
+    "context": "停车坐爱枫林晚",
+    "correct": "因为、由于",
+    "wrong": [
+      "坐下",
+      "座位"
+    ]
+  },
+  {
+    "id": "sc-9",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "谪",
+    "context": "滕子京谪守巴陵郡",
+    "correct": "因罪被贬谪，出任外官",
+    "wrong": [
+      "抵达、到任",
+      "升迁调动"
+    ]
+  },
+  {
+    "id": "sc-10",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "守",
+    "context": "滕子京谪守巴陵郡",
+    "correct": "做州郡的长官",
+    "wrong": [
+      "防守、驻守",
+      "保持、遵守"
+    ]
+  },
+  {
+    "id": "sc-11",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "越",
+    "context": "越明年",
+    "correct": "到，及",
+    "wrong": [
+      "越过、跨越",
+      "越发、更加"
+    ]
+  },
+  {
+    "id": "sc-12",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "废",
+    "context": "百废具兴",
+    "correct": "（名）荒废的事业",
+    "wrong": [
+      "废除、废弃",
+      "残废的人"
+    ]
+  },
+  {
+    "id": "sc-13",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "具",
+    "context": "百废具兴",
+    "correct": "同“俱”，全、皆",
+    "wrong": [
+      "具体、具备",
+      "工具"
+    ]
+  },
+  {
+    "id": "sc-14",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "属",
+    "context": "属予作文以记之",
+    "correct": "同“嘱”，嘱托",
+    "wrong": [
+      "隶属、属于",
+      "连缀成文"
+    ]
+  },
+  {
+    "id": "sc-15",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "胜状",
+    "context": "予观夫巴陵胜状",
+    "correct": "胜景，好景色",
+    "wrong": [
+      "胜利的样子",
+      "战胜的状态"
+    ]
+  },
+  {
+    "id": "sc-16",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "衔",
+    "context": "衔远山，吞长江",
+    "correct": "连接，含有",
+    "wrong": [
+      "用嘴含着",
+      "官衔、名号"
+    ]
+  },
+  {
+    "id": "sc-17",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "汤汤",
+    "context": "浩浩汤汤",
+    "correct": "水势浩大的样子",
+    "wrong": [
+      "汤又热又多",
+      "像汤一样翻滚"
+    ]
+  },
+  {
+    "id": "sc-18",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "备",
+    "context": "前人之述备矣",
+    "correct": "详尽，完备",
+    "wrong": [
+      "准备、预备",
+      "具备（器材）"
+    ]
+  },
+  {
+    "id": "sc-19",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "极",
+    "context": "南极潇湘",
+    "correct": "至，到达",
+    "wrong": [
+      "极点、最高点",
+      "穷尽"
+    ]
+  },
+  {
+    "id": "sc-20",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "迁客",
+    "context": "迁客骚人",
+    "correct": "被贬谪远调的官员",
+    "wrong": [
+      "迁徙的旅客",
+      "升迁的人"
+    ]
+  },
+  {
+    "id": "sc-21",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "骚人",
+    "context": "迁客骚人",
+    "correct": "文人，诗人",
+    "wrong": [
+      "行为放荡的人",
+      "发牢骚的人"
+    ]
+  },
+  {
+    "id": "sc-22",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "会",
+    "context": "多会于此",
+    "correct": "聚会",
+    "wrong": [
+      "会议、开会",
+      "恰逢、正好"
+    ]
+  },
+  {
+    "id": "sc-23",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "得无",
+    "context": "览物之情，得无异乎",
+    "correct": "表推测，恐怕、难道",
+    "wrong": [
+      "得到还是没有",
+      "得到后却丢失"
+    ]
+  },
+  {
+    "id": "sc-24",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "开",
+    "context": "连月不开",
+    "correct": "天气放晴",
+    "wrong": [
+      "打开、张开",
+      "开始、开始"
+    ]
+  },
+  {
+    "id": "sc-25",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "樯",
+    "context": "樯倾楫摧",
+    "correct": "桅杆",
+    "wrong": [
+      "城墙",
+      "帆布"
+    ]
+  },
+  {
+    "id": "sc-26",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "楫",
+    "context": "樯倾楫摧",
+    "correct": "船桨",
+    "wrong": [
+      "拱手作揖",
+      "屋脊"
+    ]
+  },
+  {
+    "id": "sc-27",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "薄",
+    "context": "薄暮冥冥",
+    "correct": "迫近",
+    "wrong": [
+      "单薄、轻薄",
+      "浅薄"
+    ]
+  },
+  {
+    "id": "sc-28",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "斯",
+    "context": "登斯楼也",
+    "correct": "这，此",
+    "wrong": [
+      "斯文、儒雅",
+      "那么，就"
+    ]
+  },
+  {
+    "id": "sc-29",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "去",
+    "context": "去国怀乡",
+    "correct": "离开",
+    "wrong": [
+      "到……去",
+      "去掉、除去"
+    ]
+  },
+  {
+    "id": "sc-30",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "国",
+    "context": "去国怀乡",
+    "correct": "国都、京城",
+    "wrong": [
+      "国家",
+      "国与国之间"
+    ]
+  },
+  {
+    "id": "sc-31",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "景",
+    "context": "至于春和景明",
+    "correct": "日光",
+    "wrong": [
+      "景色、景物",
+      "景象"
+    ]
+  },
+  {
+    "id": "sc-32",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "集",
+    "context": "沙鸥翔集",
+    "correct": "停息",
+    "wrong": [
+      "集合、聚集",
+      "文集"
+    ]
+  },
+  {
+    "id": "sc-33",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "鳞",
+    "context": "锦鳞游泳",
+    "correct": "代指鱼",
+    "wrong": [
+      "鱼鳞片",
+      "鳞次栉比的鳞"
+    ]
+  },
+  {
+    "id": "sc-34",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "皓",
+    "context": "皓月千里",
+    "correct": "洁白明亮",
+    "wrong": [
+      "浩大（水势）",
+      "白皙"
+    ]
+  },
+  {
+    "id": "sc-35",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "璧",
+    "context": "静影沉璧",
+    "correct": "圆形的玉",
+    "wrong": [
+      "墙壁",
+      "璧还之礼"
+    ]
+  },
+  {
+    "id": "sc-36",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "把",
+    "context": "把酒临风",
+    "correct": "端着，执、持",
+    "wrong": [
+      "介词“把”",
+      "把手"
+    ]
+  },
+  {
+    "id": "sc-37",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "尝",
+    "context": "予尝求古仁人之心",
+    "correct": "曾经",
+    "wrong": [
+      "尝试、品尝",
+      "辨别滋味"
+    ]
+  },
+  {
+    "id": "sc-38",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "微",
+    "context": "微斯人，吾谁与归",
+    "correct": "如果没有",
+    "wrong": [
+      "微小、轻微",
+      "微妙"
+    ]
+  },
+  {
+    "id": "sc-39",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "word",
+    "prompt": "惊",
+    "context": "波澜不惊",
+    "correct": "起，动",
+    "wrong": [
+      "惊慌、害怕",
+      "惊奇"
+    ]
+  },
+  {
+    "id": "sc-40",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "环",
+    "context": "环滁皆山也",
+    "correct": "环绕",
+    "wrong": [
+      "圆环",
+      "环顾四周"
+    ]
+  },
+  {
+    "id": "sc-41",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "蔚然",
+    "context": "望之蔚然而深秀者",
+    "correct": "茂盛的样子",
+    "wrong": [
+      "很有文采",
+      "云雾缭绕"
+    ]
+  },
+  {
+    "id": "sc-42",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "翼然",
+    "context": "有亭翼然临于泉上者",
+    "correct": "像鸟张开翅膀的样子",
+    "wrong": [
+      "张开双臂",
+      "鸟的翅膀"
+    ]
+  },
+  {
+    "id": "sc-43",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "临",
+    "context": "翼然临于泉上者",
+    "correct": "居高面下",
+    "wrong": [
+      "临近、靠近",
+      "面临、来临"
+    ]
+  },
+  {
+    "id": "sc-44",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "作",
+    "context": "作亭者谁",
+    "correct": "修建、建造",
+    "wrong": [
+      "写作、创作",
+      "发作"
+    ]
+  },
+  {
+    "id": "sc-45",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "名",
+    "context": "名之者谁",
+    "correct": "（名作动）命名",
+    "wrong": [
+      "名字、名称",
+      "出名"
+    ]
+  },
+  {
+    "id": "sc-46",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "辄",
+    "context": "饮少辄醉",
+    "correct": "就",
+    "wrong": [
+      "反而、却",
+      "往往、总是"
+    ]
+  },
+  {
+    "id": "sc-47",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "寓",
+    "context": "得之心而寓之酒也",
+    "correct": "寄托",
+    "wrong": [
+      "寓所、住所",
+      "寓言"
+    ]
+  },
+  {
+    "id": "sc-48",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "霏",
+    "context": "日出而林霏开",
+    "correct": "弥漫的云气",
+    "wrong": [
+      "雨雪",
+      "脂肪"
+    ]
+  },
+  {
+    "id": "sc-49",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "归",
+    "context": "云归而岩穴暝",
+    "correct": "聚拢",
+    "wrong": [
+      "回家、回归",
+      "归还"
+    ]
+  },
+  {
+    "id": "sc-50",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "暝",
+    "context": "云归而岩穴暝",
+    "correct": "昏暗",
+    "wrong": [
+      "明亮",
+      "天黑后睡觉"
+    ]
+  },
+  {
+    "id": "sc-51",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "芳",
+    "context": "野芳发而幽香",
+    "correct": "花（名）",
+    "wrong": [
+      "芳香的气味",
+      "芳草"
+    ]
+  },
+  {
+    "id": "sc-52",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "发",
+    "context": "野芳发而幽香",
+    "correct": "开放",
+    "wrong": [
+      "头发",
+      "出发、发生"
+    ]
+  },
+  {
+    "id": "sc-53",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "秀",
+    "context": "佳木秀而繁阴",
+    "correct": "茂盛",
+    "wrong": [
+      "秀丽、秀美",
+      "优秀"
+    ]
+  },
+  {
+    "id": "sc-54",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "负者",
+    "context": "至于负者歌于途",
+    "correct": "背着东西的人",
+    "wrong": [
+      "失败的人",
+      "倚仗权势的人"
+    ]
+  },
+  {
+    "id": "sc-55",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "伛偻",
+    "context": "伛偻提携",
+    "correct": "（借代）老人",
+    "wrong": [
+      "弯腰驼背的病症",
+      "儿童"
+    ]
+  },
+  {
+    "id": "sc-56",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "提携",
+    "context": "伛偻提携",
+    "correct": "（借代）小孩",
+    "wrong": [
+      "提拔、协助",
+      "提东西"
+    ]
+  },
+  {
+    "id": "sc-57",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "洌",
+    "context": "泉香而酒洌",
+    "correct": "清澈",
+    "wrong": [
+      "寒冷、凛冽",
+      "清冽（同义误）"
+    ]
+  },
+  {
+    "id": "sc-58",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "蔌",
+    "context": "山肴野蔌",
+    "correct": "菜蔬",
+    "wrong": [
+      "野菜的汤汁",
+      "一种乐器"
+    ]
+  },
+  {
+    "id": "sc-59",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "陈",
+    "context": "杂然而前陈者",
+    "correct": "陈列、摆开",
+    "wrong": [
+      "陈旧、陈旧",
+      "陈述"
+    ]
+  },
+  {
+    "id": "sc-60",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "酣",
+    "context": "宴酣之乐",
+    "correct": "尽兴地喝酒",
+    "wrong": [
+      "酣睡",
+      "香浓"
+    ]
+  },
+  {
+    "id": "sc-61",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "射",
+    "context": "射者中",
+    "correct": "投壶（古代游戏）",
+    "wrong": [
+      "射箭",
+      "放射光线"
+    ]
+  },
+  {
+    "id": "sc-62",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "弈",
+    "context": "弈者胜",
+    "correct": "下棋",
+    "wrong": [
+      "劳累",
+      "变戏法"
+    ]
+  },
+  {
+    "id": "sc-63",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "觥",
+    "context": "觥筹交错",
+    "correct": "酒杯",
+    "wrong": [
+      "水缸",
+      "官帽"
+    ]
+  },
+  {
+    "id": "sc-64",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "筹",
+    "context": "觥筹交错",
+    "correct": "酒筹（行令筹码）",
+    "wrong": [
+      "筹谋、打算",
+      "台账"
+    ]
+  },
+  {
+    "id": "sc-65",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "颓然",
+    "context": "颓然乎其间者",
+    "correct": "倒下的样子（醉态）",
+    "wrong": [
+      "精神颓废",
+      "倒塌的废墟"
+    ]
+  },
+  {
+    "id": "sc-66",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "翳",
+    "context": "树林阴翳",
+    "correct": "遮盖",
+    "wrong": [
+      "阴暗潮湿",
+      "枯萎凋零"
+    ]
+  },
+  {
+    "id": "sc-67",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "谓",
+    "context": "太守谓谁",
+    "correct": "是，为",
+    "wrong": [
+      "说、谓称",
+      "命名（另一义）"
+    ]
+  },
+  {
+    "id": "sc-68",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "word",
+    "prompt": "乐其乐",
+    "context": "太守之乐其乐",
+    "correct": "以……为乐；他们的快乐",
+    "wrong": [
+      "音乐很动听",
+      "很快乐很快乐"
+    ]
+  },
+  {
+    "id": "sc-69",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "word",
+    "prompt": "绝",
+    "context": "湖中人鸟声俱绝",
+    "correct": "消失，停止",
+    "wrong": [
+      "绝对、全无",
+      "断绝来往"
+    ]
+  },
+  {
+    "id": "sc-70",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "word",
+    "prompt": "余",
+    "context": "余住西湖",
+    "correct": "我",
+    "wrong": [
+      "剩余、多余",
+      "富裕"
+    ]
+  },
+  {
+    "id": "sc-71",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "word",
+    "prompt": "拏",
+    "context": "余拏一小舟",
+    "correct": "撑（船）",
+    "wrong": [
+      "拿取、握",
+      "搭乘"
+    ]
+  },
+  {
+    "id": "sc-72",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "word",
+    "prompt": "一",
+    "context": "上下一白",
+    "correct": "全，都",
+    "wrong": [
+      "数字一",
+      "一点点"
+    ]
+  },
+  {
+    "id": "sc-73",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "word",
+    "prompt": "惟",
+    "context": "惟长堤一痕",
+    "correct": "只有",
+    "wrong": [
+      "唯一、惟恐",
+      "思考"
+    ]
+  },
+  {
+    "id": "sc-74",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "word",
+    "prompt": "而已",
+    "context": "舟中人两三粒而已",
+    "correct": "罢了",
+    "wrong": [
+      "然后、接着",
+      "不过如此"
+    ]
+  },
+  {
+    "id": "sc-75",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "word",
+    "prompt": "强",
+    "context": "余强饮三大白而别",
+    "correct": "竭力、尽力",
+    "wrong": [
+      "强壮、强大",
+      "勉强（误）"
+    ]
+  },
+  {
+    "id": "sc-76",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "word",
+    "prompt": "白",
+    "context": "余强饮三大白",
+    "correct": "（古）酒杯",
+    "wrong": [
+      "白色",
+      "喝酒的白色液体"
+    ]
+  },
+  {
+    "id": "sc-77",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "word",
+    "prompt": "客",
+    "context": "问其姓氏，是金陵人，客此",
+    "correct": "（名作动）客居",
+    "wrong": [
+      "客人、宾客",
+      "客气"
+    ]
+  },
+  {
+    "id": "sc-78",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "word",
+    "prompt": "及",
+    "context": "及下船",
+    "correct": "等到",
+    "wrong": [
+      "以及、和",
+      "及时"
+    ]
+  },
+  {
+    "id": "sc-79",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "word",
+    "prompt": "莫",
+    "context": "莫说相公痴",
+    "correct": "不要",
+    "wrong": [
+      "没有（人）",
+      "莫非"
+    ]
+  },
+  {
+    "id": "sc-80",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "word",
+    "prompt": "焉得",
+    "context": "湖中焉得更有此人",
+    "correct": "哪能",
+    "wrong": [
+      "怎样得到",
+      "哪里得到（误）"
+    ]
+  },
+  {
+    "id": "sc-81",
+    "type": "实词",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "word",
+    "prompt": "是",
+    "context": "是金陵人",
+    "correct": "表判断，是",
+    "wrong": [
+      "这（代词）",
+      "正确"
+    ]
+  },
+  {
+    "id": "sc-82",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "伐",
+    "context": "齐师伐我",
+    "correct": "进攻、攻打",
+    "wrong": [
+      "砍伐（树木）",
+      "夸耀自己的功劳"
+    ]
+  },
+  {
+    "id": "sc-83",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "师",
+    "context": "齐师伐我",
+    "correct": "军队",
+    "wrong": [
+      "老师",
+      "学习、效法"
+    ]
+  },
+  {
+    "id": "sc-84",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "将",
+    "context": "公将战",
+    "correct": "将要",
+    "wrong": [
+      "率领",
+      "将领"
+    ]
+  },
+  {
+    "id": "sc-85",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "请",
+    "context": "曹刿请见",
+    "correct": "请求",
+    "wrong": [
+      "请允许我",
+      "邀请"
+    ]
+  },
+  {
+    "id": "sc-86",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "见",
+    "context": "曹刿请见",
+    "correct": "接见",
+    "wrong": [
+      "看见",
+      "见识、见解"
+    ]
+  },
+  {
+    "id": "sc-87",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "乡人",
+    "context": "其乡人曰",
+    "correct": "同乡的人",
+    "wrong": [
+      "乡下的人",
+      "乡村里的百姓"
+    ]
+  },
+  {
+    "id": "sc-88",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "肉食者",
+    "context": "肉食者谋之",
+    "correct": "吃肉的人，指居高位、享厚禄的人",
+    "wrong": [
+      "爱吃肉的人",
+      "厨房里的差役"
+    ]
+  },
+  {
+    "id": "sc-89",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "谋",
+    "context": "肉食者谋之",
+    "correct": "谋划、出主意",
+    "wrong": [
+      "谋求、营求",
+      "计谋、策略"
+    ]
+  },
+  {
+    "id": "sc-90",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "鄙",
+    "context": "肉食者鄙",
+    "correct": "浅陋，目光短浅",
+    "wrong": [
+      "卑鄙、无耻",
+      "边远的地方"
+    ]
+  },
+  {
+    "id": "sc-91",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "安",
+    "context": "衣食所安",
+    "correct": "安身（养身）",
+    "wrong": [
+      "安然、安定",
+      "怎么、哪里"
+    ]
+  },
+  {
+    "id": "sc-92",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "专",
+    "context": "弗敢专也",
+    "correct": "独自享有",
+    "wrong": [
+      "专心、专注",
+      "专门、特地"
+    ]
+  },
+  {
+    "id": "sc-93",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "对",
+    "context": "对曰",
+    "correct": "回答",
+    "wrong": [
+      "面对、对着",
+      "正确、不错"
+    ]
+  },
+  {
+    "id": "sc-94",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "惠",
+    "context": "小惠未遍",
+    "correct": "恩惠",
+    "wrong": [
+      "智慧、聪明",
+      "赏赐的物品"
+    ]
+  },
+  {
+    "id": "sc-95",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "遍",
+    "context": "小惠未遍",
+    "correct": "普遍",
+    "wrong": [
+      "一次、一遍",
+      "走遍各地"
+    ]
+  },
+  {
+    "id": "sc-96",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "从",
+    "context": "民弗从也",
+    "correct": "听从",
+    "wrong": [
+      "跟随",
+      "从事、参与"
+    ]
+  },
+  {
+    "id": "sc-97",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "牺牲",
+    "context": "牺牲玉帛",
+    "correct": "祭祀用的纯色、体壮的牲畜",
+    "wrong": [
+      "为正义舍弃生命",
+      "舍弃、放弃"
+    ]
+  },
+  {
+    "id": "sc-98",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "玉帛",
+    "context": "牺牲玉帛",
+    "correct": "祭祀用的玉和丝织品",
+    "wrong": [
+      "珍贵的珠宝",
+      "赠送的礼物"
+    ]
+  },
+  {
+    "id": "sc-99",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "加",
+    "context": "弗敢加也",
+    "correct": "虚夸、夸大",
+    "wrong": [
+      "增加、添加",
+      "加以、施加"
+    ]
+  },
+  {
+    "id": "sc-100",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "信",
+    "context": "必以信",
+    "correct": "实情",
+    "wrong": [
+      "信用、诚信",
+      "书信、信件"
+    ]
+  },
+  {
+    "id": "sc-101",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "孚",
+    "context": "小信未孚",
+    "correct": "信用（使人信服）",
+    "wrong": [
+      "浮夸、夸大",
+      "俘获、擒获"
+    ]
+  },
+  {
+    "id": "sc-102",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "福",
+    "context": "神弗福也",
+    "correct": "赐福、保佑",
+    "wrong": [
+      "幸福、美满",
+      "福气、运气"
+    ]
+  },
+  {
+    "id": "sc-103",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "狱",
+    "context": "小大之狱",
+    "correct": "诉讼事件",
+    "wrong": [
+      "监狱",
+      "牢狱之灾"
+    ]
+  },
+  {
+    "id": "sc-104",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "察",
+    "context": "虽不能察",
+    "correct": "明察",
+    "wrong": [
+      "观察、观看",
+      "考察、调查"
+    ]
+  },
+  {
+    "id": "sc-105",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "情",
+    "context": "必以情",
+    "correct": "诚、诚实",
+    "wrong": [
+      "感情、情感",
+      "情况、情形"
+    ]
+  },
+  {
+    "id": "sc-106",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "忠",
+    "context": "忠之属也",
+    "correct": "尽力做好分内的事",
+    "wrong": [
+      "忠诚、忠心",
+      "忠于君主"
+    ]
+  },
+  {
+    "id": "sc-107",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "属",
+    "context": "忠之属也",
+    "correct": "类",
+    "wrong": [
+      "属于、归属",
+      "嘱托、嘱咐"
+    ]
+  },
+  {
+    "id": "sc-108",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "可以",
+    "context": "可以一战",
+    "correct": "可以凭借",
+    "wrong": [
+      "可能、能够",
+      "应该、应当"
+    ]
+  },
+  {
+    "id": "sc-109",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "乘",
+    "context": "公与之乘",
+    "correct": "共乘一车",
+    "wrong": [
+      "乘坐、搭乘",
+      "趁着、乘机"
+    ]
+  },
+  {
+    "id": "sc-110",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "鼓",
+    "context": "公将鼓之",
+    "correct": "击鼓进军",
+    "wrong": [
+      "鼓声、战鼓",
+      "击鼓助威"
+    ]
+  },
+  {
+    "id": "sc-111",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "败绩",
+    "context": "齐师败绩",
+    "correct": "大败",
+    "wrong": [
+      "成绩很差",
+      "失败的记录"
+    ]
+  },
+  {
+    "id": "sc-112",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "驰",
+    "context": "公将驰之",
+    "correct": "驱车追赶",
+    "wrong": [
+      "疾行、奔跑",
+      "放松、松弛"
+    ]
+  },
+  {
+    "id": "sc-113",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "辙",
+    "context": "下视其辙",
+    "correct": "车轮碾出的痕迹",
+    "wrong": [
+      "车辙很深",
+      "道路、路途"
+    ]
+  },
+  {
+    "id": "sc-114",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "轼",
+    "context": "登轼而望之",
+    "correct": "车前的横木",
+    "wrong": [
+      "车厢",
+      "车盖"
+    ]
+  },
+  {
+    "id": "sc-115",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "遂",
+    "context": "遂逐齐师",
+    "correct": "于是、就",
+    "wrong": [
+      "终于、最终",
+      "顺遂、如意"
+    ]
+  },
+  {
+    "id": "sc-116",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "逐",
+    "context": "遂逐齐师",
+    "correct": "追赶、追击",
+    "wrong": [
+      "驱逐、赶走",
+      "逐个、依次"
+    ]
+  },
+  {
+    "id": "sc-117",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "既",
+    "context": "既克",
+    "correct": "已经",
+    "wrong": [
+      "既然",
+      "尽、完"
+    ]
+  },
+  {
+    "id": "sc-118",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "克",
+    "context": "既克",
+    "correct": "战胜",
+    "wrong": [
+      "克制、约束",
+      "能够、胜任"
+    ]
+  },
+  {
+    "id": "sc-119",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "故",
+    "context": "公问其故",
+    "correct": "原因、缘故",
+    "wrong": [
+      "所以、因此",
+      "旧的、从前的"
+    ]
+  },
+  {
+    "id": "sc-120",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "作",
+    "context": "一鼓作气",
+    "correct": "振作",
+    "wrong": [
+      "创作、写作",
+      "做、干"
+    ]
+  },
+  {
+    "id": "sc-121",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "再",
+    "context": "再而衰",
+    "correct": "第二次",
+    "wrong": [
+      "又一次",
+      "再三、屡次"
+    ]
+  },
+  {
+    "id": "sc-122",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "竭",
+    "context": "三而竭",
+    "correct": "穷尽",
+    "wrong": [
+      "竭力、尽力",
+      "枯竭、干涸"
+    ]
+  },
+  {
+    "id": "sc-123",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "盈",
+    "context": "彼竭我盈",
+    "correct": "充满",
+    "wrong": [
+      "盈利、赚钱",
+      "盈余、剩余"
+    ]
+  },
+  {
+    "id": "sc-124",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "测",
+    "context": "难测也",
+    "correct": "推测、估计",
+    "wrong": [
+      "测量、丈量",
+      "测量水的深浅"
+    ]
+  },
+  {
+    "id": "sc-125",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "伏",
+    "context": "惧有伏焉",
+    "correct": "埋伏",
+    "wrong": [
+      "伏案、趴在桌上",
+      "伏下身子"
+    ]
+  },
+  {
+    "id": "sc-126",
+    "type": "实词",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "word",
+    "prompt": "靡",
+    "context": "望其旗靡",
+    "correct": "倒下",
+    "wrong": [
+      "萎靡不振",
+      "奢侈、浪费"
+    ]
+  }
+]

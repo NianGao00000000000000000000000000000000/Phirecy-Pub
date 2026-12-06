@@ -1,0 +1,12 @@
+{
+  "schema": "1.0",
+  "note": "把 .txt 放入本目录的子文件夹，并在 groups 中登记；file 为相对本目录的路径。",
+  "groups": [
+    {
+      "name": "示例",
+      "files": [
+        { "title": "陋室铭", "file": "示例/陋室铭.txt" }
+      ]
+    }
+  ]
+}

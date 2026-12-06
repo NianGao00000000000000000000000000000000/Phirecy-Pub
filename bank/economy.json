@@ -1,0 +1,22 @@
+{
+  "schema": "1.0",
+  "source": "Phirecy-实施计划-v0.3.md 第 7 节；2026-11-28 用户修订电池规则",
+  "battery": {
+    "max": null,
+    "dailyRecovery": 0,
+    "gainPerRun": {
+      "formula": "0.25 * score / total",
+      "capPerRun": null
+    },
+    "breakStreakPenalty": 1,
+    "appliesToRandom": true,
+    "note": "暂不设上限；每日不自动恢复；每次有计分的测试（含随机）按 0.25 × 分数/总分 获得电池。"
+  },
+  "miaocoin": {
+    "gainPerRun": {
+      "formula": "100 * score / total"
+    },
+    "appliesToRandom": true,
+    "note": "沿用第 7 节；随机测试与其他测试同口径发放。"
+  }
+}

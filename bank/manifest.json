@@ -1,0 +1,53 @@
+{
+  "schema": "1.0",
+  "subjects": [
+    {
+      "id": "语文",
+      "name": "语文",
+      "en": "CHINESE",
+      "knowledge": [
+        { "id": "pinyin", "name": "拼音", "en": "PINYIN", "type": "cards", "data": "bank/语文/pinyin.json", "cover": "answer", "count": 190 },
+        { "id": "idiom", "name": "成语", "en": "IDIOM", "type": "cards", "data": "bank/语文/idiom.json", "cover": "answer", "count": 77 },
+        { "id": "gushiwen", "name": "古诗文", "en": "VERSE", "type": "poems", "data": "bank/语文/poems/index.json", "count": 23 },
+        { "id": "content-words", "name": "实词", "en": "WORD", "type": "grouped-cards", "groupBy": "tag", "data": "bank/语文/content-words.json", "cover": "answer", "count": 126 },
+        { "id": "function-words", "name": "虚词", "en": "WORD", "type": "grouped-cards", "groupBy": "tag", "data": "bank/语文/function-words.json", "cover": "answer", "count": 44 },
+        { "id": "literature", "name": "文学常识", "en": "KNOWLEDGE", "type": "cards", "data": "bank/语文/literature.json", "cover": "answer", "count": 13 }
+      ]
+    },
+    {
+      "id": "自定义背诵",
+      "name": "自定义背诵",
+      "en": "CUSTOM",
+      "knowledge": [
+        { "id": "custom", "name": "自定义背诵", "en": "CUSTOM", "type": "custom", "data": "bank/自定义背诵/index.json" }
+      ]
+    },
+    {
+      "id": "数学",
+      "name": "数学",
+      "en": "MATH",
+      "knowledge": [
+        { "id": "trig", "name": "三角表", "en": "TRIG", "type": "trig", "count": 9 },
+        { "id": "special", "name": "专项练习", "en": "DRILL", "type": "special", "count": 2 }
+      ]
+    },
+    {
+      "id": "化学",
+      "name": "化学",
+      "en": "CHEMISTRY",
+      "knowledge": [
+        { "id": "knowledge", "name": "要点", "en": "KNOWLEDGE", "type": "cards", "data": "bank/化学/knowledge.json", "cover": "answer", "count": 37 },
+        { "id": "elements", "name": "元素表", "en": "ELEMENTS", "type": "elements", "data": "bank/化学/elements.json", "count": 92 }
+      ]
+    },
+    {
+      "id": "团章",
+      "name": "团章",
+      "en": "LEAGUE",
+      "knowledge": [
+        { "id": "data", "name": "条文", "en": "ARTICLES", "type": "cards", "data": "bank/团章/data.json", "cover": "answer", "count": 43 },
+        { "id": "overview", "name": "要点总览", "en": "OVERVIEW", "type": "overview", "data": "bank/团章/overview.json", "count": 5 }
+      ]
+    }
+  ]
+}

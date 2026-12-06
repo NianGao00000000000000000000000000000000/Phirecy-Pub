@@ -1,0 +1,35 @@
+{
+  "schema": "1.0",
+  "source": "Phirecy-实施计划-v0.3.md 第 3 节（23 方式）",
+  "methods": {
+    "py1": { "subject": "语文", "group": "拼音", "name": "单读音", "n": 1, "nRule": "items", "t0": 5, "N0": 10, "judge": "single" },
+    "py2": { "subject": "语文", "group": "拼音", "name": "四选一", "n": 4, "nRule": "items", "t0": 3, "N0": 8, "judge": "group" },
+    "py3": { "subject": "语文", "group": "拼音", "name": "四组选一", "n": 16, "nRule": "items", "t0": 2.5, "N0": 4, "judge": "group" },
+    "py4": { "subject": "语文", "group": "拼音", "name": "十六项多选", "n": 16, "nRule": "items", "t0": 2.5, "N0": 4, "judge": "group" },
+    "py5": { "subject": "语文", "group": "拼音", "name": "十六项改正", "n": 16, "nRule": "items", "t0": 4, "N0": 4, "judge": "group-correct" },
+
+    "cy1": { "subject": "语文", "group": "成语", "name": "成语选释义", "n": 1, "nRule": "items", "t0": 6, "N0": 10, "judge": "single" },
+    "cy2": { "subject": "语文", "group": "成语", "name": "释义选成语", "n": 1, "nRule": "items", "t0": 7, "N0": 8, "judge": "single" },
+    "cy3": { "subject": "语文", "group": "成语", "name": "四选一", "n": 4, "nRule": "items", "t0": 3, "N0": 8, "judge": "group" },
+    "cy4": { "subject": "语文", "group": "成语", "name": "四项改正", "n": 4, "nRule": "items", "t0": 5, "N0": 6, "judge": "group-correct" },
+
+    "gw1": { "subject": "语文", "group": "古诗文", "name": "逐字默写", "n": null, "nRule": "chars", "t0": 1.1, "N0": 4, "judge": "group-chars" },
+    "gw2": { "subject": "语文", "group": "古诗文", "name": "实词", "n": 4, "nRule": "items", "t0": 3.5, "N0": 10, "judge": "group" },
+    "gw3": { "subject": "语文", "group": "古诗文", "name": "虚词", "n": 4, "nRule": "items", "t0": 4, "N0": 8, "judge": "group" },
+    "gw4": { "subject": "语文", "group": "古诗文", "name": "文学常识判断", "n": 1, "nRule": "items", "t0": 5, "N0": 10, "judge": "single" },
+    "gw5": { "subject": "语文", "group": "古诗文", "name": "文学常识四选一", "n": 4, "nRule": "items", "t0": 3, "N0": 8, "judge": "group" },
+
+    "m1": { "subject": "数学", "group": "数学", "name": "单次运算", "n": 1, "nRule": "items", "t0": 15, "N0": 10, "judge": "single" },
+    "m2": { "subject": "数学", "group": "数学", "name": "多次运算", "n": 1, "nRule": "items", "t0": 45, "N0": 5, "judge": "single" },
+    "m3": { "subject": "数学", "group": "数学", "name": "方程", "n": 1, "nRule": "items", "t0": 60, "N0": 5, "judge": "single" },
+    "m4": { "subject": "数学", "group": "数学", "name": "因式分解/整式乘法", "n": 1, "nRule": "items", "t0": 30, "N0": 6, "judge": "single" },
+
+    "h1": { "subject": "化学", "group": "化学", "name": "选正确", "n": 1, "nRule": "items", "t0": 8, "N0": 10, "judge": "single" },
+    "h2": { "subject": "化学", "group": "化学", "name": "找错误", "n": 1, "nRule": "items", "t0": 8, "N0": 10, "judge": "single" },
+    "h3": { "subject": "化学", "group": "元素", "name": "元素推断", "n": 1, "nRule": "items", "t0": 6, "N0": 10, "judge": "single" },
+
+    "tz1": { "subject": "团章", "group": "团章", "name": "团章单选", "n": 1, "nRule": "items", "t0": 8, "N0": 10, "judge": "single" },
+    "tz2": { "subject": "团章", "group": "团章", "name": "团章多选", "n": 1, "nRule": "items", "t0": 12, "N0": 6, "judge": "multi" },
+    "tz3": { "subject": "团章", "group": "团章", "name": "团章默写", "n": null, "nRule": "chars", "t0": 1.2, "N0": 1, "judge": "group-chars" }
+  }
+}

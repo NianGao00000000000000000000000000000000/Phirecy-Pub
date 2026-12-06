@@ -1,0 +1,4141 @@
+[
+  {
+    "id": "yd-01",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "创造宣言"
+    ],
+    "kind": "pinyin",
+    "word": "搽",
+    "context": "搽粉、搽药",
+    "targets": [
+      {
+        "char": "搽",
+        "pinyin": "chá",
+        "wrong": [
+          "tú",
+          "chán"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-02",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "中国人失掉自信力了吗"
+    ],
+    "kind": "pinyin",
+    "word": "玄虚",
+    "context": "玄虚",
+    "targets": [
+      {
+        "char": "玄",
+        "pinyin": "xuán",
+        "wrong": [
+          "xián",
+          "xuàn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-03",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "中国人失掉自信力了吗"
+    ],
+    "kind": "pinyin",
+    "word": "渺茫",
+    "context": "渺茫",
+    "targets": [
+      {
+        "char": "渺",
+        "pinyin": "miǎo",
+        "wrong": [
+          "miáo",
+          "miào"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-04",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "中国人失掉自信力了吗"
+    ],
+    "kind": "pinyin",
+    "word": "诓骗",
+    "context": "诓骗",
+    "targets": [
+      {
+        "char": "诓",
+        "pinyin": "kuāng",
+        "wrong": [
+          "kuàng",
+          "kuáng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-05",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "中国人失掉自信力了吗"
+    ],
+    "kind": "pinyin",
+    "word": "前仆后继",
+    "context": "前仆后继",
+    "targets": [
+      {
+        "char": "仆",
+        "pinyin": "pū",
+        "wrong": [
+          "pú",
+          "bǔ"
+        ],
+        "note": "倒下"
+      }
+    ]
+  },
+  {
+    "id": "yd-06",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "中国人失掉自信力了吗"
+    ],
+    "kind": "pinyin",
+    "word": "慨叹",
+    "context": "慨叹",
+    "targets": [
+      {
+        "char": "慨",
+        "pinyin": "kǎi",
+        "wrong": [
+          "kài",
+          "kǎ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-07",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "中国人失掉自信力了吗"
+    ],
+    "kind": "pinyin",
+    "word": "省悟",
+    "context": "省悟",
+    "targets": [
+      {
+        "char": "省",
+        "pinyin": "xǐng",
+        "wrong": [
+          "shěng",
+          "xīng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-08",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "中国人失掉自信力了吗"
+    ],
+    "kind": "pinyin",
+    "word": "脊梁",
+    "context": "脊梁",
+    "targets": [
+      {
+        "char": "脊",
+        "pinyin": "jǐ",
+        "wrong": [
+          "jí",
+          "jī"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-09",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "谈骨气"
+    ],
+    "kind": "pinyin",
+    "word": "吆喝",
+    "context": "吆喝",
+    "targets": [
+      {
+        "char": "吆",
+        "pinyin": "yāo",
+        "wrong": [
+          "yōu",
+          "yáo"
+        ]
+      },
+      {
+        "char": "喝",
+        "pinyin": "he",
+        "wrong": [
+          "hē",
+          "hè"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-10",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "谈骨气"
+    ],
+    "kind": "pinyin",
+    "word": "宁可",
+    "context": "宁可",
+    "targets": [
+      {
+        "char": "宁",
+        "pinyin": "nìng",
+        "wrong": [
+          "níng",
+          "nǐng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-11",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "谈骨气"
+    ],
+    "kind": "pinyin",
+    "word": "嗟来之食",
+    "context": "嗟来之食",
+    "targets": [
+      {
+        "char": "嗟",
+        "pinyin": "jiē",
+        "wrong": [
+          "jié",
+          "cuō"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-12",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "谈骨气"
+    ],
+    "kind": "pinyin",
+    "word": "气概",
+    "context": "气概",
+    "targets": [
+      {
+        "char": "概",
+        "pinyin": "gài",
+        "wrong": [
+          "kǎi",
+          "gǎi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-13",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "创造宣言"
+    ],
+    "kind": "pinyin",
+    "word": "中伤",
+    "context": "中伤",
+    "targets": [
+      {
+        "char": "中",
+        "pinyin": "zhòng",
+        "wrong": [
+          "zhōng",
+          "chōng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-14",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "创造宣言"
+    ],
+    "kind": "pinyin",
+    "word": "遁词",
+    "context": "遁词",
+    "targets": [
+      {
+        "char": "遁",
+        "pinyin": "dùn",
+        "wrong": [
+          "xún",
+          "tún"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-15",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "创造宣言"
+    ],
+    "kind": "pinyin",
+    "word": "豢养",
+    "context": "豢养",
+    "targets": [
+      {
+        "char": "豢",
+        "pinyin": "huàn",
+        "wrong": [
+          "juàn",
+          "quán"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-16",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "创造宣言"
+    ],
+    "kind": "pinyin",
+    "word": "曾参",
+    "context": "曾参（孔子弟子）",
+    "targets": [
+      {
+        "char": "曾",
+        "pinyin": "zēng",
+        "wrong": [
+          "céng"
+        ]
+      },
+      {
+        "char": "参",
+        "pinyin": "shēn",
+        "wrong": [
+          "cān"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-17",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "创造宣言"
+    ],
+    "kind": "pinyin",
+    "word": "玄奘",
+    "context": "玄奘（唐代高僧）",
+    "targets": [
+      {
+        "char": "奘",
+        "pinyin": "zàng",
+        "wrong": [
+          "zhuǎng",
+          "zhuàng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-18",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "创造宣言"
+    ],
+    "kind": "pinyin",
+    "word": "陡然",
+    "context": "陡然",
+    "targets": [
+      {
+        "char": "陡",
+        "pinyin": "dǒu",
+        "wrong": [
+          "zǒu",
+          "tú"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-19",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "创造宣言"
+    ],
+    "kind": "pinyin",
+    "word": "烟囱",
+    "context": "烟囱",
+    "targets": [
+      {
+        "char": "囱",
+        "pinyin": "cōng",
+        "wrong": [
+          "chuāng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-20",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "创造宣言"
+    ],
+    "kind": "pinyin",
+    "word": "苏彝世",
+    "context": "苏彝世（瑞士城市）",
+    "targets": [
+      {
+        "char": "彝",
+        "pinyin": "yí",
+        "wrong": [
+          "yī",
+          "yì"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-21",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "培养接班人的全文（第7课）"
+    ],
+    "kind": "pinyin",
+    "word": "商榷",
+    "context": "商榷",
+    "targets": [
+      {
+        "char": "榷",
+        "pinyin": "què",
+        "wrong": [
+          "jué",
+          "quǎn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-22",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "培养接班人的全文（第7课）"
+    ],
+    "kind": "pinyin",
+    "word": "精髓",
+    "context": "精髓",
+    "targets": [
+      {
+        "char": "髓",
+        "pinyin": "suǐ",
+        "wrong": [
+          "suí"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-23",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "培养接班人的全文（第7课）"
+    ],
+    "kind": "pinyin",
+    "word": "鸿鹄",
+    "context": "鸿鹄之志",
+    "targets": [
+      {
+        "char": "鹄",
+        "pinyin": "hú",
+        "wrong": [
+          "hào",
+          "gào"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-24",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "培养接班人的全文（第7课）"
+    ],
+    "kind": "pinyin",
+    "word": "坚忍不拔",
+    "context": "坚忍不拔",
+    "targets": [
+      {
+        "char": "忍",
+        "pinyin": "rěn",
+        "wrong": [
+          "rèn",
+          "rǔn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-25",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "培养接班人的全文（第7课）"
+    ],
+    "kind": "pinyin",
+    "word": "干涸",
+    "context": "干涸",
+    "targets": [
+      {
+        "char": "涸",
+        "pinyin": "hé",
+        "wrong": [
+          "gù",
+          "kū"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-26",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "pinyin",
+    "word": "谪",
+    "context": "谪守巴陵郡",
+    "targets": [
+      {
+        "char": "谪",
+        "pinyin": "zhé",
+        "wrong": [
+          "dí",
+          "shì"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-27",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "pinyin",
+    "word": "属",
+    "context": "属予作文以记之",
+    "targets": [
+      {
+        "char": "属",
+        "pinyin": "zhǔ",
+        "wrong": [
+          "shǔ",
+          "zhù"
+        ],
+        "note": "通“嘱”"
+      }
+    ]
+  },
+  {
+    "id": "yd-28",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "pinyin",
+    "word": "浩浩汤汤",
+    "context": "浩浩汤汤",
+    "targets": [
+      {
+        "char": "汤",
+        "pinyin": "shāng",
+        "wrong": [
+          "tāng",
+          "shàng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-29",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "pinyin",
+    "word": "霪雨",
+    "context": "霪雨霏霏",
+    "targets": [
+      {
+        "char": "霪",
+        "pinyin": "yín",
+        "wrong": [
+          "yíng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-30",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "pinyin",
+    "word": "樯倾楫摧",
+    "context": "樯倾楫摧",
+    "targets": [
+      {
+        "char": "樯",
+        "pinyin": "qiáng",
+        "wrong": [
+          "qián"
+        ]
+      },
+      {
+        "char": "楫",
+        "pinyin": "jí",
+        "wrong": [
+          "jì",
+          "jī"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-31",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "pinyin",
+    "word": "薄暮",
+    "context": "薄暮冥冥",
+    "targets": [
+      {
+        "char": "薄",
+        "pinyin": "bó",
+        "wrong": [
+          "báo",
+          "bò"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-32",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "pinyin",
+    "word": "岸芷汀兰",
+    "context": "岸芷汀兰",
+    "targets": [
+      {
+        "char": "芷",
+        "pinyin": "zhǐ",
+        "wrong": [
+          "bǐ"
+        ]
+      },
+      {
+        "char": "汀",
+        "pinyin": "tīng",
+        "wrong": [
+          "dīng",
+          "dǐng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-33",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "pinyin",
+    "word": "宠辱偕忘",
+    "context": "宠辱偕忘",
+    "targets": [
+      {
+        "char": "偕",
+        "pinyin": "xié",
+        "wrong": [
+          "jiē",
+          "jiě"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-34",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "岳阳楼记"
+    ],
+    "kind": "pinyin",
+    "word": "怒号",
+    "context": "阴风怒号",
+    "targets": [
+      {
+        "char": "号",
+        "pinyin": "háo",
+        "wrong": [
+          "hào",
+          "hǎo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-35",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "pinyin",
+    "word": "环滁",
+    "context": "环滁皆山也",
+    "targets": [
+      {
+        "char": "滁",
+        "pinyin": "chú",
+        "wrong": [
+          "zhū",
+          "chù"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-36",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "pinyin",
+    "word": "林壑",
+    "context": "林壑尤美",
+    "targets": [
+      {
+        "char": "壑",
+        "pinyin": "hè",
+        "wrong": [
+          "huò",
+          "gé"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-37",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "pinyin",
+    "word": "辄",
+    "context": "饮少辄醉",
+    "targets": [
+      {
+        "char": "辄",
+        "pinyin": "zhé",
+        "wrong": [
+          "chè",
+          "zè"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-38",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "pinyin",
+    "word": "岩穴暝",
+    "context": "岩穴暝",
+    "targets": [
+      {
+        "char": "暝",
+        "pinyin": "míng",
+        "wrong": [
+          "mín"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-39",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "pinyin",
+    "word": "野蔌",
+    "context": "山肴野蔌",
+    "targets": [
+      {
+        "char": "蔌",
+        "pinyin": "sù",
+        "wrong": [
+          "shù",
+          "sòu"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-40",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "pinyin",
+    "word": "酒洌",
+    "context": "泉香而酒洌",
+    "targets": [
+      {
+        "char": "洌",
+        "pinyin": "liè",
+        "wrong": [
+          "lì",
+          "liě"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-41",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "pinyin",
+    "word": "弈者胜",
+    "context": "弈者胜",
+    "targets": [
+      {
+        "char": "弈",
+        "pinyin": "yì",
+        "wrong": [
+          "yī",
+          "lún"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-42",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "pinyin",
+    "word": "阴翳",
+    "context": "树林阴翳",
+    "targets": [
+      {
+        "char": "翳",
+        "pinyin": "yì",
+        "wrong": [
+          "yī",
+          "máo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-43",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "pinyin",
+    "word": "琅琊",
+    "context": "琅琊，山名",
+    "targets": [
+      {
+        "char": "琅",
+        "pinyin": "láng",
+        "wrong": [
+          "liáng"
+        ]
+      },
+      {
+        "char": "琊",
+        "pinyin": "yá",
+        "wrong": [
+          "yé",
+          "xié"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-44",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "pinyin",
+    "word": "伛偻",
+    "context": "伛偻提携",
+    "targets": [
+      {
+        "char": "伛",
+        "pinyin": "yǔ",
+        "wrong": [
+          "óu",
+          "qū"
+        ]
+      },
+      {
+        "char": "偻",
+        "pinyin": "lǚ",
+        "wrong": [
+          "lóu"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-45",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "醉翁亭记"
+    ],
+    "kind": "pinyin",
+    "word": "觥筹",
+    "context": "觥筹交错",
+    "targets": [
+      {
+        "char": "觥",
+        "pinyin": "gōng",
+        "wrong": [
+          "guāng"
+        ]
+      },
+      {
+        "char": "筹",
+        "pinyin": "chóu",
+        "wrong": [
+          "zhōu",
+          "zhòu"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-46",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "pinyin",
+    "word": "更定",
+    "context": "是日更定矣",
+    "targets": [
+      {
+        "char": "更",
+        "pinyin": "gēng",
+        "wrong": [
+          "gèng",
+          "jīng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-47",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "pinyin",
+    "word": "拏",
+    "context": "余拏一小舟",
+    "targets": [
+      {
+        "char": "拏",
+        "pinyin": "ná",
+        "wrong": [
+          "nú",
+          "lá"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-48",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "pinyin",
+    "word": "毳衣",
+    "context": "拥毳衣炉火",
+    "targets": [
+      {
+        "char": "毳",
+        "pinyin": "cuì",
+        "wrong": [
+          "máo",
+          "suì"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-49",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "pinyin",
+    "word": "雾凇沆砀",
+    "context": "雾凇沆砀",
+    "targets": [
+      {
+        "char": "凇",
+        "pinyin": "sōng",
+        "wrong": [
+          "cōng"
+        ]
+      },
+      {
+        "char": "沆",
+        "pinyin": "hàng",
+        "wrong": [
+          "kàng",
+          "háng"
+        ]
+      },
+      {
+        "char": "砀",
+        "pinyin": "dàng",
+        "wrong": [
+          "tàng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-50",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "湖心亭看雪"
+    ],
+    "kind": "pinyin",
+    "word": "强饮",
+    "context": "余强饮三大白",
+    "targets": [
+      {
+        "char": "强",
+        "pinyin": "qiǎng",
+        "wrong": [
+          "qiáng",
+          "jiàng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-51",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "阴晦",
+    "context": "阴晦",
+    "targets": [
+      {
+        "char": "晦",
+        "pinyin": "huì",
+        "wrong": [
+          "huǐ",
+          "huí"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-52",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "萧索",
+    "context": "萧索",
+    "targets": [
+      {
+        "char": "索",
+        "pinyin": "suǒ",
+        "wrong": [
+          "suó",
+          "suò"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-53",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "伶俐",
+    "context": "伶俐",
+    "targets": [
+      {
+        "char": "俐",
+        "pinyin": "lì",
+        "wrong": [
+          "lí",
+          "lī"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-54",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "愕然",
+    "context": "愕然",
+    "targets": [
+      {
+        "char": "愕",
+        "pinyin": "è",
+        "wrong": [
+          "é",
+          "ē"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-55",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "鄙夷",
+    "context": "鄙夷",
+    "targets": [
+      {
+        "char": "鄙",
+        "pinyin": "bǐ",
+        "wrong": [
+          "bí",
+          "bì"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-56",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "嗤笑",
+    "context": "嗤笑",
+    "targets": [
+      {
+        "char": "嗤",
+        "pinyin": "chī",
+        "wrong": [
+          "chí",
+          "chì"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-57",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "应酬",
+    "context": "应酬",
+    "targets": [
+      {
+        "char": "应",
+        "pinyin": "yìng",
+        "wrong": [
+          "yīng",
+          "yíng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-58",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "惘然",
+    "context": "惘然",
+    "targets": [
+      {
+        "char": "惘",
+        "pinyin": "wǎng",
+        "wrong": [
+          "wáng",
+          "wàng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-59",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "隔膜",
+    "context": "隔膜",
+    "targets": [
+      {
+        "char": "膜",
+        "pinyin": "mó",
+        "wrong": [
+          "mò",
+          "mō"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-60",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "恣睢",
+    "context": "恣睢",
+    "targets": [
+      {
+        "char": "恣",
+        "pinyin": "zì",
+        "wrong": [
+          "zí",
+          "zī"
+        ]
+      },
+      {
+        "char": "睢",
+        "pinyin": "suī",
+        "wrong": [
+          "jū",
+          "suǐ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-61",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "瓦楞",
+    "context": "瓦楞",
+    "targets": [
+      {
+        "char": "楞",
+        "pinyin": "lèng",
+        "wrong": [
+          "léng",
+          "lēng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-62",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "胯下",
+    "context": "胯下",
+    "targets": [
+      {
+        "char": "胯",
+        "pinyin": "kuà",
+        "wrong": [
+          "kuá",
+          "kuā"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-63",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "装弶",
+    "context": "装弶",
+    "targets": [
+      {
+        "char": "弶",
+        "pinyin": "jiàng",
+        "wrong": [
+          "jiāng",
+          "qiàng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-64",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "明晃晃",
+    "context": "明晃晃",
+    "targets": [
+      {
+        "char": "晃",
+        "pinyin": "huǎng",
+        "wrong": [
+          "huàng",
+          "huáng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-65",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "毡帽",
+    "context": "毡帽",
+    "targets": [
+      {
+        "char": "毡",
+        "pinyin": "zhān",
+        "wrong": [
+          "zhán",
+          "zhàn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-66",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "秕谷",
+    "context": "秕谷",
+    "targets": [
+      {
+        "char": "秕",
+        "pinyin": "bǐ",
+        "wrong": [
+          "bí",
+          "bì"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-67",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "竹匾",
+    "context": "竹匾",
+    "targets": [
+      {
+        "char": "匾",
+        "pinyin": "biǎn",
+        "wrong": [
+          "bián",
+          "biàn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-68",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "鹁鸪",
+    "context": "鹁鸪",
+    "targets": [
+      {
+        "char": "鹁",
+        "pinyin": "bó",
+        "wrong": [
+          "bù",
+          "bò"
+        ]
+      },
+      {
+        "char": "鸪",
+        "pinyin": "gū",
+        "wrong": [
+          "gú",
+          "gù"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-69",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "缚住",
+    "context": "缚住",
+    "targets": [
+      {
+        "char": "缚",
+        "pinyin": "fù",
+        "wrong": [
+          "fú",
+          "fū"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-70",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "潮汛",
+    "context": "潮汛",
+    "targets": [
+      {
+        "char": "汛",
+        "pinyin": "xùn",
+        "wrong": [
+          "xún",
+          "xūn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-71",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "颧骨",
+    "context": "颧骨",
+    "targets": [
+      {
+        "char": "颧",
+        "pinyin": "quán",
+        "wrong": [
+          "quàn",
+          "quān"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-72",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "髀",
+    "context": "髀",
+    "targets": [
+      {
+        "char": "髀",
+        "pinyin": "bì",
+        "wrong": [
+          "bí",
+          "bī"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-73",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "伶仃",
+    "context": "伶仃",
+    "targets": [
+      {
+        "char": "仃",
+        "pinyin": "dīng",
+        "wrong": [
+          "díng",
+          "dìng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-74",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "惶恐",
+    "context": "惶恐",
+    "targets": [
+      {
+        "char": "惶",
+        "pinyin": "huáng",
+        "wrong": [
+          "huàng",
+          "huāng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-75",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "瑟索",
+    "context": "瑟索",
+    "targets": [
+      {
+        "char": "瑟",
+        "pinyin": "sè",
+        "wrong": [
+          "shè",
+          "sé"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-76",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "寒噤",
+    "context": "寒噤",
+    "targets": [
+      {
+        "char": "噤",
+        "pinyin": "jìn",
+        "wrong": [
+          "jín",
+          "jīn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-77",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "厚障壁",
+    "context": "厚障壁",
+    "targets": [
+      {
+        "char": "障",
+        "pinyin": "zhàng",
+        "wrong": [
+          "zháng",
+          "zhāng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-78",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "打拱",
+    "context": "打拱",
+    "targets": [
+      {
+        "char": "拱",
+        "pinyin": "gǒng",
+        "wrong": [
+          "góng",
+          "gòng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-79",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "深黛",
+    "context": "深黛",
+    "targets": [
+      {
+        "char": "黛",
+        "pinyin": "dài",
+        "wrong": [
+          "dái",
+          "dāi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-80",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "栅栏",
+    "context": "栅栏",
+    "targets": [
+      {
+        "char": "栅",
+        "pinyin": "zhà",
+        "wrong": [
+          "shān",
+          "cè"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-81",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "气闷",
+    "context": "气闷",
+    "targets": [
+      {
+        "char": "闷",
+        "pinyin": "mèn",
+        "wrong": [
+          "mēn",
+          "měn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-82",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "潺潺",
+    "context": "潺潺",
+    "targets": [
+      {
+        "char": "潺",
+        "pinyin": "chán",
+        "wrong": [
+          "chàn",
+          "chān"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-83",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "15 故乡"
+    ],
+    "kind": "pinyin",
+    "word": "折本",
+    "context": "折本",
+    "targets": [
+      {
+        "char": "折",
+        "pinyin": "shé",
+        "wrong": [
+          "zhé",
+          "zhē"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-84",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "拮据",
+    "context": "拮据",
+    "targets": [
+      {
+        "char": "拮",
+        "pinyin": "jié",
+        "wrong": [
+          "jiè",
+          "jiē"
+        ]
+      },
+      {
+        "char": "据",
+        "pinyin": "jū",
+        "wrong": [
+          "jù",
+          "jǔ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-85",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "栈桥",
+    "context": "栈桥",
+    "targets": [
+      {
+        "char": "栈",
+        "pinyin": "zhàn",
+        "wrong": [
+          "zhán",
+          "zhān"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-86",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "糟蹋",
+    "context": "糟蹋",
+    "targets": [
+      {
+        "char": "蹋",
+        "pinyin": "tà",
+        "wrong": [
+          "tā",
+          "tá"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-87",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "别墅",
+    "context": "别墅",
+    "targets": [
+      {
+        "char": "墅",
+        "pinyin": "shù",
+        "wrong": [
+          "shǔ",
+          "yě"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-88",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "褴褛",
+    "context": "褴褛",
+    "targets": [
+      {
+        "char": "褴",
+        "pinyin": "lán",
+        "wrong": [
+          "làn",
+          "lān"
+        ]
+      },
+      {
+        "char": "褛",
+        "pinyin": "lǚ",
+        "wrong": [
+          "lǔ",
+          "lōu"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-89",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "女婿",
+    "context": "女婿",
+    "targets": [
+      {
+        "char": "婿",
+        "pinyin": "xù",
+        "wrong": [
+          "xú",
+          "xū"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-90",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "端详",
+    "context": "端详",
+    "targets": [
+      {
+        "char": "详",
+        "pinyin": "xiáng",
+        "wrong": [
+          "xiàng",
+          "xiāng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-91",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "恭维",
+    "context": "恭维",
+    "targets": [
+      {
+        "char": "恭",
+        "pinyin": "gōng",
+        "wrong": [
+          "góng",
+          "gòng"
+        ]
+      },
+      {
+        "char": "维",
+        "pinyin": "wéi",
+        "wrong": [
+          "wèi",
+          "wēi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-92",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "阔绰",
+    "context": "阔绰",
+    "targets": [
+      {
+        "char": "绰",
+        "pinyin": "chuò",
+        "wrong": [
+          "chāo",
+          "zhuó"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-93",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "煞白",
+    "context": "煞白",
+    "targets": [
+      {
+        "char": "煞",
+        "pinyin": "shà",
+        "wrong": [
+          "shā",
+          "shá"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-94",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "嘟囔",
+    "context": "嘟囔",
+    "targets": [
+      {
+        "char": "囔",
+        "pinyin": "nang",
+        "wrong": [
+          "náng",
+          "nāng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-95",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "与日俱增",
+    "context": "与日俱增",
+    "targets": [
+      {
+        "char": "俱",
+        "pinyin": "jù",
+        "wrong": [
+          "jú",
+          "jū"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-96",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "十拿九稳",
+    "context": "十拿九稳",
+    "targets": [
+      {
+        "char": "稳",
+        "pinyin": "wěn",
+        "wrong": [
+          "wén",
+          "wèn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-97",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "郑重其事",
+    "context": "郑重其事",
+    "targets": [
+      {
+        "char": "郑",
+        "pinyin": "zhèng",
+        "wrong": [
+          "zhéng",
+          "zhēng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-98",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "衣冠整齐",
+    "context": "衣冠整齐",
+    "targets": [
+      {
+        "char": "冠",
+        "pinyin": "guān",
+        "wrong": [
+          "guàn",
+          "guǎn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-99",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "永不变更",
+    "context": "永不变更",
+    "targets": [
+      {
+        "char": "更",
+        "pinyin": "gēng",
+        "wrong": [
+          "gèng",
+          "jīng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-100",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "无赖",
+    "context": "无赖",
+    "targets": [
+      {
+        "char": "赖",
+        "pinyin": "lài",
+        "wrong": [
+          "lái",
+          "lāi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-101",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "惯例",
+    "context": "惯例",
+    "targets": [
+      {
+        "char": "惯",
+        "pinyin": "guàn",
+        "wrong": [
+          "guán",
+          "guān"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-102",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "赔偿",
+    "context": "赔偿",
+    "targets": [
+      {
+        "char": "偿",
+        "pinyin": "cháng",
+        "wrong": [
+          "chàng",
+          "chāng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-103",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "牡蛎",
+    "context": "牡蛎",
+    "targets": [
+      {
+        "char": "蛎",
+        "pinyin": "lì",
+        "wrong": [
+          "lí",
+          "lī"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-104",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "撬开",
+    "context": "撬开",
+    "targets": [
+      {
+        "char": "撬",
+        "pinyin": "qiào",
+        "wrong": [
+          "qiáo",
+          "qiāo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-105",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "诧异",
+    "context": "诧异",
+    "targets": [
+      {
+        "char": "诧",
+        "pinyin": "chà",
+        "wrong": [
+          "zhà",
+          "chá"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-106",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "神色张皇",
+    "context": "神色张皇",
+    "targets": [
+      {
+        "char": "皇",
+        "pinyin": "huáng",
+        "wrong": [
+          "huàng",
+          "huāng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-107",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "拖累",
+    "context": "拖累",
+    "targets": [
+      {
+        "char": "累",
+        "pinyin": "lěi",
+        "wrong": [
+          "lèi",
+          "léi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-108",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "流氓",
+    "context": "流氓",
+    "targets": [
+      {
+        "char": "氓",
+        "pinyin": "máng",
+        "wrong": [
+          "méng",
+          "mǎng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-109",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "一文不值",
+    "context": "一文不值",
+    "targets": [
+      {
+        "char": "值",
+        "pinyin": "zhí",
+        "wrong": [
+          "zhì",
+          "zhī"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-110",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "狼狈不堪",
+    "context": "狼狈不堪",
+    "targets": [
+      {
+        "char": "狈",
+        "pinyin": "bèi",
+        "wrong": [
+          "béi",
+          "bēi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-111",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "16 我的叔叔于勒"
+    ],
+    "kind": "pinyin",
+    "word": "莫名其妙",
+    "context": "莫名其妙",
+    "targets": [
+      {
+        "char": "妙",
+        "pinyin": "miào",
+        "wrong": [
+          "miáo",
+          "miāo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-112",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "旧茬儿",
+    "context": "旧茬儿",
+    "targets": [
+      {
+        "char": "茬",
+        "pinyin": "chá",
+        "wrong": [
+          "zhá",
+          "chā"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-113",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "抠",
+    "context": "抠",
+    "targets": [
+      {
+        "char": "抠",
+        "pinyin": "kōu",
+        "wrong": [
+          "kóu",
+          "kòu"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-114",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "觅食",
+    "context": "觅食",
+    "targets": [
+      {
+        "char": "觅",
+        "pinyin": "mì",
+        "wrong": [
+          "mí",
+          "mī"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-115",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "嬉闹",
+    "context": "嬉闹",
+    "targets": [
+      {
+        "char": "嬉",
+        "pinyin": "xī",
+        "wrong": [
+          "xǐ",
+          "xí"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-116",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "空旷",
+    "context": "空旷",
+    "targets": [
+      {
+        "char": "旷",
+        "pinyin": "kuàng",
+        "wrong": [
+          "kuáng",
+          "kuāng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-117",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "撩逗",
+    "context": "撩逗",
+    "targets": [
+      {
+        "char": "撩",
+        "pinyin": "liáo",
+        "wrong": [
+          "liāo",
+          "liào"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-118",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "掺杂",
+    "context": "掺杂",
+    "targets": [
+      {
+        "char": "掺",
+        "pinyin": "chān",
+        "wrong": [
+          "shǎn",
+          "cān"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-119",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "驱除",
+    "context": "驱除",
+    "targets": [
+      {
+        "char": "驱",
+        "pinyin": "qū",
+        "wrong": [
+          "qú",
+          "qù"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-120",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "镰刀",
+    "context": "镰刀",
+    "targets": [
+      {
+        "char": "镰",
+        "pinyin": "lián",
+        "wrong": [
+          "liàn",
+          "liān"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-121",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "眺望",
+    "context": "眺望",
+    "targets": [
+      {
+        "char": "眺",
+        "pinyin": "tiào",
+        "wrong": [
+          "tiáo",
+          "tiāo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-122",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "朦朦胧胧",
+    "context": "朦朦胧胧",
+    "targets": [
+      {
+        "char": "朦",
+        "pinyin": "méng",
+        "wrong": [
+          "mèng",
+          "mēng"
+        ]
+      },
+      {
+        "char": "胧",
+        "pinyin": "lóng",
+        "wrong": [
+          "lòng",
+          "lōng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-123",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "撅断",
+    "context": "撅断",
+    "targets": [
+      {
+        "char": "撅",
+        "pinyin": "juē",
+        "wrong": [
+          "jué",
+          "juě"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-124",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "均匀",
+    "context": "均匀",
+    "targets": [
+      {
+        "char": "匀",
+        "pinyin": "yún",
+        "wrong": [
+          "yùn",
+          "yūn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-125",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "永恒",
+    "context": "永恒",
+    "targets": [
+      {
+        "char": "恒",
+        "pinyin": "héng",
+        "wrong": [
+          "hèng",
+          "hēng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-126",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "纯粹",
+    "context": "纯粹",
+    "targets": [
+      {
+        "char": "粹",
+        "pinyin": "cuì",
+        "wrong": [
+          "cuí",
+          "cuī"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-127",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "胆怯",
+    "context": "胆怯",
+    "targets": [
+      {
+        "char": "怯",
+        "pinyin": "qiè",
+        "wrong": [
+          "què",
+          "qiē"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-128",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "万顷",
+    "context": "万顷",
+    "targets": [
+      {
+        "char": "顷",
+        "pinyin": "qǐng",
+        "wrong": [
+          "qīng",
+          "qíng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-129",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "萤火虫",
+    "context": "萤火虫",
+    "targets": [
+      {
+        "char": "萤",
+        "pinyin": "yíng",
+        "wrong": [
+          "yìng",
+          "yīng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-130",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "旋风",
+    "context": "旋风",
+    "targets": [
+      {
+        "char": "旋",
+        "pinyin": "xuàn",
+        "wrong": [
+          "xuán",
+          "suàn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-131",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "稠密",
+    "context": "稠密",
+    "targets": [
+      {
+        "char": "稠",
+        "pinyin": "chóu",
+        "wrong": [
+          "chòu",
+          "chōu"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-132",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "蓬松",
+    "context": "蓬松",
+    "targets": [
+      {
+        "char": "蓬",
+        "pinyin": "péng",
+        "wrong": [
+          "pèng",
+          "pēng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-133",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "吮吸",
+    "context": "吮吸",
+    "targets": [
+      {
+        "char": "吮",
+        "pinyin": "shǔn",
+        "wrong": [
+          "yǔn",
+          "shùn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-134",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "置之不理",
+    "context": "置之不理",
+    "targets": [
+      {
+        "char": "置",
+        "pinyin": "zhì",
+        "wrong": [
+          "zhí",
+          "zhī"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-135",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "17 孤独之旅"
+    ],
+    "kind": "pinyin",
+    "word": "歇斯底里",
+    "context": "歇斯底里",
+    "targets": [
+      {
+        "char": "歇",
+        "pinyin": "xiē",
+        "wrong": [
+          "xié",
+          "xiè"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-136",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "鞍",
+    "context": "马鞍",
+    "targets": [
+      {
+        "char": "鞍",
+        "pinyin": "ān",
+        "wrong": [
+          "án",
+          "àn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-137",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "抡",
+    "context": "抡起",
+    "targets": [
+      {
+        "char": "抡",
+        "pinyin": "lūn",
+        "wrong": [
+          "lún",
+          "lǔn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-138",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "烙",
+    "context": "烙饼",
+    "targets": [
+      {
+        "char": "烙",
+        "pinyin": "lào",
+        "wrong": [
+          "luò",
+          "lāo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-139",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "烟囱",
+    "context": "烟囱",
+    "targets": [
+      {
+        "char": "囱",
+        "pinyin": "cōng",
+        "wrong": [
+          "tōng",
+          "chuāng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-140",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "驾驭",
+    "context": "驾驭",
+    "targets": [
+      {
+        "char": "驭",
+        "pinyin": "yù",
+        "wrong": [
+          "yú",
+          "yū"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-141",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "熏陶",
+    "context": "熏陶",
+    "targets": [
+      {
+        "char": "熏",
+        "pinyin": "xūn",
+        "wrong": [
+          "xún",
+          "xùn"
+        ]
+      },
+      {
+        "char": "陶",
+        "pinyin": "táo",
+        "wrong": [
+          "tào",
+          "tāo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-142",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "隐匿",
+    "context": "隐匿",
+    "targets": [
+      {
+        "char": "匿",
+        "pinyin": "nì",
+        "wrong": [
+          "ní",
+          "nī"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-143",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "憋闷",
+    "context": "憋闷",
+    "targets": [
+      {
+        "char": "憋",
+        "pinyin": "biē",
+        "wrong": [
+          "bié",
+          "biè"
+        ]
+      },
+      {
+        "char": "闷",
+        "pinyin": "mèn",
+        "wrong": [
+          "mēn",
+          "měn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-144",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "掂量",
+    "context": "掂量",
+    "targets": [
+      {
+        "char": "掂",
+        "pinyin": "diān",
+        "wrong": [
+          "dián",
+          "diàn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-145",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "一气呵成",
+    "context": "一气呵成",
+    "targets": [
+      {
+        "char": "呵",
+        "pinyin": "hē",
+        "wrong": [
+          "hè",
+          "kē"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-146",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "不知好歹",
+    "context": "不知好歹",
+    "targets": [
+      {
+        "char": "歹",
+        "pinyin": "dǎi",
+        "wrong": [
+          "dái",
+          "dài"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-147",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "两肋插刀",
+    "context": "两肋插刀",
+    "targets": [
+      {
+        "char": "肋",
+        "pinyin": "lèi",
+        "wrong": [
+          "lè",
+          "léi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-148",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "如坐针毡",
+    "context": "如坐针毡",
+    "targets": [
+      {
+        "char": "毡",
+        "pinyin": "zhān",
+        "wrong": [
+          "zhán",
+          "zhàn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-149",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "晌午",
+    "context": "晌午",
+    "targets": [
+      {
+        "char": "晌",
+        "pinyin": "shǎng",
+        "wrong": [
+          "xiǎng",
+          "shàng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-150",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "痱子",
+    "context": "痱子",
+    "targets": [
+      {
+        "char": "痱",
+        "pinyin": "fèi",
+        "wrong": [
+          "féi",
+          "fēi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-151",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "害臊",
+    "context": "害臊",
+    "targets": [
+      {
+        "char": "臊",
+        "pinyin": "sào",
+        "wrong": [
+          "sāo",
+          "zào"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-152",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "擀面杖",
+    "context": "擀面杖",
+    "targets": [
+      {
+        "char": "擀",
+        "pinyin": "gǎn",
+        "wrong": [
+          "gán",
+          "gàn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-153",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "威吓",
+    "context": "威吓",
+    "targets": [
+      {
+        "char": "吓",
+        "pinyin": "hè",
+        "wrong": [
+          "xià",
+          "hé"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-154",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "纤夫",
+    "context": "纤夫",
+    "targets": [
+      {
+        "char": "纤",
+        "pinyin": "qiàn",
+        "wrong": [
+          "xiān",
+          "qiān"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-155",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "腌臜",
+    "context": "腌臜",
+    "targets": [
+      {
+        "char": "腌",
+        "pinyin": "ā",
+        "wrong": [
+          "yān",
+          "yǎn"
+        ]
+      },
+      {
+        "char": "臜",
+        "pinyin": "zā",
+        "wrong": [
+          "zān",
+          "cuán"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-156",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "乍蓬",
+    "context": "乍蓬",
+    "targets": [
+      {
+        "char": "乍",
+        "pinyin": "zhà",
+        "wrong": [
+          "zhá",
+          "zhā"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-157",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "捯气",
+    "context": "捯气",
+    "targets": [
+      {
+        "char": "捯",
+        "pinyin": "dáo",
+        "wrong": [
+          "dào",
+          "dāo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-158",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "拗不过",
+    "context": "拗不过",
+    "targets": [
+      {
+        "char": "拗",
+        "pinyin": "niù",
+        "wrong": [
+          "ǎo",
+          "ào"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-159",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "筵席",
+    "context": "筵席",
+    "targets": [
+      {
+        "char": "筵",
+        "pinyin": "yán",
+        "wrong": [
+          "yàn",
+          "yǎn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-160",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "勒令",
+    "context": "勒令",
+    "targets": [
+      {
+        "char": "勒",
+        "pinyin": "lè",
+        "wrong": [
+          "lēi",
+          "lěi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-161",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "温驯",
+    "context": "温驯",
+    "targets": [
+      {
+        "char": "驯",
+        "pinyin": "xùn",
+        "wrong": [
+          "xún",
+          "xūn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-162",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "坍塌",
+    "context": "坍塌",
+    "targets": [
+      {
+        "char": "坍",
+        "pinyin": "tān",
+        "wrong": [
+          "tán",
+          "tàn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-163",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "枯燥",
+    "context": "枯燥",
+    "targets": [
+      {
+        "char": "燥",
+        "pinyin": "zào",
+        "wrong": [
+          "záo",
+          "zāo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-164",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "咬牙切齿",
+    "context": "咬牙切齿",
+    "targets": [
+      {
+        "char": "切",
+        "pinyin": "qiè",
+        "wrong": [
+          "qiē",
+          "qiě"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-165",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "勃然大怒",
+    "context": "勃然大怒",
+    "targets": [
+      {
+        "char": "勃",
+        "pinyin": "bó",
+        "wrong": [
+          "bò",
+          "bō"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-166",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "不依不饶",
+    "context": "不依不饶",
+    "targets": [
+      {
+        "char": "饶",
+        "pinyin": "ráo",
+        "wrong": [
+          "rào",
+          "rāo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-167",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "面如重枣",
+    "context": "面如重枣",
+    "targets": [
+      {
+        "char": "重",
+        "pinyin": "zhòng",
+        "wrong": [
+          "chóng",
+          "zhǒng"
+        ]
+      },
+      {
+        "char": "枣",
+        "pinyin": "zǎo",
+        "wrong": [
+          "záo",
+          "zào"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-168",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "三顾茅庐",
+    "context": "三顾茅庐",
+    "targets": [
+      {
+        "char": "庐",
+        "pinyin": "lú",
+        "wrong": [
+          "lù",
+          "lū"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-169",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "礼贤下士",
+    "context": "礼贤下士",
+    "targets": [
+      {
+        "char": "贤",
+        "pinyin": "xián",
+        "wrong": [
+          "xiàn",
+          "xiān"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-170",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "腰缠万贯",
+    "context": "腰缠万贯",
+    "targets": [
+      {
+        "char": "缠",
+        "pinyin": "chán",
+        "wrong": [
+          "chàn",
+          "chān"
+        ]
+      },
+      {
+        "char": "贯",
+        "pinyin": "guàn",
+        "wrong": [
+          "guán",
+          "guān"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-171",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "云山雾罩",
+    "context": "云山雾罩",
+    "targets": [
+      {
+        "char": "罩",
+        "pinyin": "zhào",
+        "wrong": [
+          "zháo",
+          "zhāo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-172",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "攀山越岭",
+    "context": "攀山越岭",
+    "targets": [
+      {
+        "char": "岭",
+        "pinyin": "lǐng",
+        "wrong": [
+          "líng",
+          "lìng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-173",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "芒刺在背",
+    "context": "芒刺在背",
+    "targets": [
+      {
+        "char": "刺",
+        "pinyin": "cì",
+        "wrong": [
+          "cí",
+          "cī"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-174",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "莺啼燕啭",
+    "context": "莺啼燕啭",
+    "targets": [
+      {
+        "char": "啭",
+        "pinyin": "zhuàn",
+        "wrong": [
+          "zhǎn",
+          "zhuān"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-175",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "形影不离",
+    "context": "形影不离",
+    "targets": [
+      {
+        "char": "影",
+        "pinyin": "yǐng",
+        "wrong": [
+          "yíng",
+          "yìng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-176",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "呱呱坠地",
+    "context": "呱呱坠地",
+    "targets": [
+      {
+        "char": "呱",
+        "pinyin": "gū",
+        "wrong": [
+          "guā",
+          "gǔ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-177",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "威风凛凛",
+    "context": "威风凛凛",
+    "targets": [
+      {
+        "char": "凛",
+        "pinyin": "lǐn",
+        "wrong": [
+          "lín",
+          "lìn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-178",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "戏谑",
+    "context": "戏谑",
+    "targets": [
+      {
+        "char": "谑",
+        "pinyin": "xuè",
+        "wrong": [
+          "nüè",
+          "xuē"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-179",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "断壁残垣",
+    "context": "断壁残垣",
+    "targets": [
+      {
+        "char": "垣",
+        "pinyin": "yuán",
+        "wrong": [
+          "yuàn",
+          "yuān"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-180",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "蓬蒿",
+    "context": "蓬蒿",
+    "targets": [
+      {
+        "char": "蒿",
+        "pinyin": "hāo",
+        "wrong": [
+          "háo",
+          "hào"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-181",
+    "type": "读音",
+    "grade": "九年级上期",
+    "tags": [
+      "18 蒲柳人家"
+    ],
+    "kind": "pinyin",
+    "word": "皲裂",
+    "context": "皲裂",
+    "targets": [
+      {
+        "char": "皲",
+        "pinyin": "jūn",
+        "wrong": [
+          "jún",
+          "jùn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-182",
+    "type": "读音",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "pinyin",
+    "word": "曹刿",
+    "context": "曹刿论战",
+    "targets": [
+      {
+        "char": "刿",
+        "pinyin": "guì",
+        "wrong": [
+          "guǐ",
+          "kuì"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-183",
+    "type": "读音",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "pinyin",
+    "word": "又何间焉",
+    "context": "又何间焉",
+    "targets": [
+      {
+        "char": "间",
+        "pinyin": "jiàn",
+        "wrong": [
+          "jiān",
+          "jiǎn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-184",
+    "type": "读音",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "pinyin",
+    "word": "肉食者鄙",
+    "context": "肉食者鄙",
+    "targets": [
+      {
+        "char": "鄙",
+        "pinyin": "bǐ",
+        "wrong": [
+          "bí",
+          "bì"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-185",
+    "type": "读音",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "pinyin",
+    "word": "牺牲玉帛",
+    "context": "牺牲玉帛",
+    "targets": [
+      {
+        "char": "帛",
+        "pinyin": "bó",
+        "wrong": [
+          "bò",
+          "bō"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-186",
+    "type": "读音",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "pinyin",
+    "word": "小信未孚",
+    "context": "小信未孚",
+    "targets": [
+      {
+        "char": "孚",
+        "pinyin": "fú",
+        "wrong": [
+          "fù",
+          "fū"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-187",
+    "type": "读音",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "pinyin",
+    "word": "登轼而望之",
+    "context": "登轼而望之",
+    "targets": [
+      {
+        "char": "轼",
+        "pinyin": "shì",
+        "wrong": [
+          "shí",
+          "shī"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-188",
+    "type": "读音",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "pinyin",
+    "word": "下视其辙",
+    "context": "下视其辙",
+    "targets": [
+      {
+        "char": "辙",
+        "pinyin": "zhé",
+        "wrong": [
+          "zhè",
+          "zhē"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-189",
+    "type": "读音",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "pinyin",
+    "word": "夫战，勇气也",
+    "context": "夫战",
+    "targets": [
+      {
+        "char": "夫",
+        "pinyin": "fú",
+        "wrong": [
+          "fū",
+          "fù"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yd-190",
+    "type": "读音",
+    "grade": "九年级下期",
+    "tags": [
+      "曹刿论战"
+    ],
+    "kind": "pinyin",
+    "word": "望其旗靡",
+    "context": "望其旗靡",
+    "targets": [
+      {
+        "char": "靡",
+        "pinyin": "mǐ",
+        "wrong": [
+          "mí",
+          "mì"
+        ]
+      }
+    ]
+  }
+]
