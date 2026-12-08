@@ -1,7 +1,7 @@
 /* Phirecy · Service Worker（M6）
  * 题库 / 静态资源两类策略：题库缓存优先（版本号不变即复用），其余网络优先、离线回退缓存。
  */
-const VERSION = "phirecy-0.3.6";
+const VERSION = "phirecy-0.3.7";
 const CORE = [
   "./",
   "./index.html",

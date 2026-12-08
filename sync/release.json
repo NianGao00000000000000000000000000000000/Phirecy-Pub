@@ -3,23 +3,23 @@
   "channel": "stable",
   "minSupported": "0.3.0",
   "latest": {
-    "version": "0.3.6",
-    "build": 306,
-    "publishedAt": "2026-12-07T23:23:14.169Z",
-    "notes": "新增自定义背诵本机篇目库（新建文件夹、文件与编辑）；Windows / Android 应用内自动更新（进度、断点续传、完成后安装提示）；Windows 新增 NSIS 安装器；Android 发布包强制证书签名与验签。",
+    "version": "0.3.7",
+    "build": 307,
+    "publishedAt": "2026-12-08T14:10:50.348Z",
+    "notes": "古诗库全部篇目学期统一为九上（九下 9 篇迁入九上）；题库版本 0.3.7；用于验证应用内自动更新检查、下载与安装。",
     "win": {
-      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.6/Phirecy-Setup-0.3.6.exe",
-      "bytes": 123209289,
-      "sha256": "7d5f3188db69fe7e5f5d281e10a5c73766ef8c4e83792c954a32d9b35a89178b"
+      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.7/Phirecy-Setup-0.3.7.exe",
+      "bytes": 123209381,
+      "sha256": "e6288b87701718f465da4ec338cf3f008f295da8c800c4099f2b958b36454481"
     },
     "android": {
-      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.6/Phirecy-0.3.6.apk",
-      "bytes": 4903098,
-      "sha256": "188313f2522f13f0fef504d017d092cd512c0867150e082df2612e5a27d25830",
-      "versionCode": 306
+      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.7/Phirecy-0.3.7.apk",
+      "bytes": 4903174,
+      "sha256": "ad9ad4f4b8b6104d87c94af750d403d19ba77a67446865278a39bfc876bde50f",
+      "versionCode": 307
     },
     "pwa": {
-      "build": "phirecy-0.3.6"
+      "build": "phirecy-0.3.7"
     }
   }
 }
