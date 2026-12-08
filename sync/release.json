@@ -3,23 +3,23 @@
   "channel": "stable",
   "minSupported": "0.3.0",
   "latest": {
-    "version": "0.3.5",
-    "build": 305,
-    "publishedAt": "2026-12-07T13:56:59.560Z",
-    "notes": "修复 Manager 回滚缺陷：回滚时同步更新 bank/version.json 与新历史快照，版本 +1，不再出现哈希不一致。",
+    "version": "0.3.6",
+    "build": 306,
+    "publishedAt": "2026-12-07T23:23:14.169Z",
+    "notes": "新增自定义背诵本机篇目库（新建文件夹、文件与编辑）；Windows / Android 应用内自动更新（进度、断点续传、完成后安装提示）；Windows 新增 NSIS 安装器；Android 发布包强制证书签名与验签。",
     "win": {
-      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.5/Phirecy-Portable-0.3.5.exe",
-      "bytes": 112275331,
-      "sha256": "2ce302f63c1b5ec08609dea29c9c8d478c57b810f3bab3badaee1a5999d3a7e7"
+      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.6/Phirecy-Setup-0.3.6.exe",
+      "bytes": 123209289,
+      "sha256": "7d5f3188db69fe7e5f5d281e10a5c73766ef8c4e83792c954a32d9b35a89178b"
     },
     "android": {
-      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.5/Phirecy-0.3.5.apk",
-      "bytes": 4897870,
-      "sha256": "95aae2151b91a764d463d38ffd29c9730e7ba7780808a1bf5009fe6f302d0310",
-      "versionCode": 305
+      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.6/Phirecy-0.3.6.apk",
+      "bytes": 4903098,
+      "sha256": "188313f2522f13f0fef504d017d092cd512c0867150e082df2612e5a27d25830",
+      "versionCode": 306
     },
     "pwa": {
-      "build": "phirecy-0.3.5"
+      "build": "phirecy-0.3.6"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema": "1.0",
-  "version": "0.3.5",
-  "generatedAt": "2026-12-07T10:20:00+08:00",
+  "version": "0.3.6",
+  "generatedAt": "2026-12-08T07:10:00+08:00",
   "files": {
     "bank/economy.json": "e950211c377a9341f1268c33325f432796a1b46d5196dcd5adcac9425660349b",
     "bank/level.json": "9c4346a5d82c9d794002f04eeb653a5e44d4a01212805b9572271a3b0b0f4d27",
