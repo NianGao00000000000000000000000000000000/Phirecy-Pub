@@ -1,9 +1,9 @@
 {
   "schema": "1.0",
-  "version": "0.3.7.1",
-  "generatedAt": "2026-12-10T22:51:30.235Z",
+  "version": "0.3.7.2",
+  "generatedAt": "2026-12-10T23:02:57.046Z",
   "files": {
-    "bank/economy.json": "e950211c377a9341f1268c33325f432796a1b46d5196dcd5adcac9425660349b",
+    "bank/economy.json": "ad74e82851b3f440f3838e5072e7a7881e3638bec5684cc821340080a1bddecc",
     "bank/level.json": "9c4346a5d82c9d794002f04eeb653a5e44d4a01212805b9572271a3b0b0f4d27",
     "bank/manifest.json": "fb6a67b6d124c551bc760095ced49cbd372b28d7cd7cbbdd03d499556fae6894",
     "bank/rks.json": "5fa23c16e6772c0bd3b3f76489876acd4c43c55f971f1de81b58ea6a1687f9ac",
@@ -44,7 +44,7 @@
     "bank/语文/poems/index.json": "1f6d1f0d6154368e2565341b05b7dee94bb8c60718240d32429c5166780322cd"
   },
   "sizes": {
-    "bank/economy.json": 656,
+    "bank/economy.json": 709,
     "bank/level.json": 908,
     "bank/manifest.json": 2466,
     "bank/rks.json": 733,
