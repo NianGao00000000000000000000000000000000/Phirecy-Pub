@@ -1,25 +1,31 @@
 {
-  "schema": "1.0",
+  "schema": "1.1",
   "channel": "stable",
   "minSupported": "0.3.0",
   "latest": {
-    "version": "0.3.7",
-    "build": 307,
-    "publishedAt": "2026-12-08T14:10:50.348Z",
-    "notes": "古诗库全部篇目学期统一为九上（九下 9 篇迁入九上）；题库版本 0.3.7；用于验证应用内自动更新检查、下载与安装。",
+    "version": "0.3.8",
+    "build": 308,
+    "publishedAt": "2026-12-10T22:56:34.509Z",
+    "notes": "应用与题库双版本：题库可在不更新安装包的情况下单独发布（v0.3.7.1），应用更新不再要求题库同版本；新增题库热更（本地叠加层、SHA-256 校验、失败回滚）；个人中心可分别检查应用与题库更新。",
     "win": {
-      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.7/Phirecy-Setup-0.3.7.exe",
-      "bytes": 123209381,
-      "sha256": "e6288b87701718f465da4ec338cf3f008f295da8c800c4099f2b958b36454481"
+      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.8/Phirecy-Setup-0.3.8.exe",
+      "bytes": 123212329,
+      "sha256": "73219fccade7c9198b24d3f8cae24ef10750050430a82bb1744294bd1404caf4"
     },
     "android": {
-      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.7/Phirecy-0.3.7.apk",
-      "bytes": 4903174,
-      "sha256": "ad9ad4f4b8b6104d87c94af750d403d19ba77a67446865278a39bfc876bde50f",
-      "versionCode": 307
+      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.8/Phirecy-0.3.8.apk",
+      "bytes": 4907114,
+      "sha256": "c083ff397818c3aa212564cce67c4228a6d3e41df90e89329fca99c702d3bbb6",
+      "versionCode": 308
     },
     "pwa": {
-      "build": "phirecy-0.3.7"
+      "build": "phirecy-0.3.8"
     }
+  },
+  "bank": {
+    "version": "0.3.7.1",
+    "generatedAt": "2026-12-10T22:51:30.235Z",
+    "url": "https://niangao00000000000000000000000000000000.github.io/Phirecy-Pub/bank/version.json",
+    "manifest": "https://niangao00000000000000000000000000000000.github.io/Phirecy-Pub/bank/manifest.json"
   }
 }
