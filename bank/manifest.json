@@ -8,7 +8,7 @@
       "knowledge": [
         { "id": "pinyin", "name": "拼音", "en": "PINYIN", "type": "cards", "data": "bank/语文/pinyin.json", "cover": "answer", "count": 190 },
         { "id": "idiom", "name": "成语", "en": "IDIOM", "type": "cards", "data": "bank/语文/idiom.json", "cover": "answer", "count": 77 },
-        { "id": "gushiwen", "name": "古诗文", "en": "VERSE", "type": "poems", "data": "bank/语文/poems/index.json", "count": 23 },
+        { "id": "gushiwen", "name": "古诗文", "en": "VERSE", "type": "poems", "data": "bank/语文/poems/index.json", "count": 24 },
         { "id": "content-words", "name": "实词", "en": "WORD", "type": "grouped-cards", "groupBy": "tag", "data": "bank/语文/content-words.json", "cover": "answer", "count": 126 },
         { "id": "function-words", "name": "虚词", "en": "WORD", "type": "grouped-cards", "groupBy": "tag", "data": "bank/语文/function-words.json", "cover": "answer", "count": 44 },
         { "id": "literature", "name": "文学常识", "en": "KNOWLEDGE", "type": "cards", "data": "bank/语文/literature.json", "cover": "answer", "count": 13 }
