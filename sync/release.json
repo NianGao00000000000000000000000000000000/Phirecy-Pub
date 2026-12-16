@@ -3,23 +3,23 @@
   "channel": "stable",
   "minSupported": "0.3.0",
   "latest": {
-    "version": "0.3.9",
-    "build": 309,
-    "publishedAt": "2026-12-15T14:09:17.909Z",
-    "notes": "修复安卓更新面板：已是最新时不再弹出更新窗；Windows/Android 安装包按钮可正常下载；题库检查改读资源源（应用 0.3.9 首次可正确热更到 0.3.7.4）；状态信息与按钮分行显示",
+    "version": "0.4.0",
+    "build": 400,
+    "publishedAt": "2026-12-16T14:15:40.772Z",
+    "notes": "自定义背诵单条目拆分为「查看 / 背诵 / 编辑」三个子页面：查看页逐句展示原文，背诵页保留逐字背诵器，编辑页独立保存到本机；旧链接默认进入查看页",
     "win": {
-      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.9/Phirecy-Setup-0.3.9.exe",
-      "bytes": 123213975,
-      "sha256": "883d3157b2dab992e7949da0472bda85edd11c67cb6da7dca7a1aaaaa84db639"
+      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.4.0/Phirecy-Setup-0.4.0.exe",
+      "bytes": 123214290,
+      "sha256": "5e7344c8c873769610b2331b090a8b4d0c6f91efdec91cf18b63611c53d0308d"
     },
     "android": {
-      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.3.9/Phirecy-0.3.9.apk",
-      "bytes": 4909835,
-      "sha256": "c69e30038a2bf7d8022c23c5015a79f3a80d7b9cddec0b9f4f8db3caa11151bc",
-      "versionCode": 309
+      "url": "https://github.com/NianGao00000000000000000000000000000000/Phirecy-Pub/releases/download/v0.4.0/Phirecy-0.4.0.apk",
+      "bytes": 4910183,
+      "sha256": "cab3a91689ec7a669595ce8991ed83d1d4bdfccce0b7b95a20db4fd45ba14c1f",
+      "versionCode": 400
     },
     "pwa": {
-      "build": "phirecy-0.3.9"
+      "build": "phirecy-0.4.0"
     }
   },
   "bank": {
